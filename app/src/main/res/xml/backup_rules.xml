@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- include the app databases so Android's Auto Backup will back them up to the user's Google account -->
+    <include domain="database" path="."/>
+</full-backup-content>
